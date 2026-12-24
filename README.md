@@ -2,7 +2,7 @@
 
 ## What the owner needs to know
 
-The website runs on GitHub Pages. You do not need to run commands to keep it online.
+The live website at https://doctorunknown.com/ is served through Cloudflare from a copy of this repository. Merging to `main` does not update the live site by itself; the served copy must be updated as well.
 The preview and validation commands are for whoever makes website changes.
 
 - Keep the domain registration renewed and account recovery details current.
@@ -28,7 +28,7 @@ Developer instructions: see [For developers](#for-developers) below.
 
 ## Hosting
 
-The site is served by GitHub Pages from the `main` branch, root folder, with the custom domain `doctorunknown.com`. No build step is required.
+Visitors reach the site through Cloudflare, which serves a separate copy of this repository's `main` branch. GitHub Pages also deploys `main` with the custom domain `doctorunknown.com`, but visitors are not served that copy. No build step is required.
 
 ---
 
@@ -61,7 +61,7 @@ Doctor Unknown™ is an unregistered trademark claimed by the Owner. It has not 
 
 © 2026 Andrew Nahmias (Andrew Jourdan). All rights reserved.
 
-This repository is public so that the website can be hosted on GitHub Pages. Public visibility is not a license. Apart from the limited rights that GitHub's Terms of Service give other GitHub users to view and fork public repositories within GitHub, no license is granted to copy, modify, distribute, publicly display or create derivative works from any part of this website or repository, in whole or in part, without the Owner's prior written permission. Requests for permission may be sent to unknown@doctorunknown.com.
+This repository is public. Public visibility is not a license. Apart from the limited rights that GitHub's Terms of Service give other GitHub users to view and fork public repositories within GitHub, no license is granted to copy, modify, distribute, publicly display or create derivative works from any part of this website or repository, in whole or in part, without the Owner's prior written permission. Requests for permission may be sent to unknown@doctorunknown.com.
 
 ### Third-party material
 
