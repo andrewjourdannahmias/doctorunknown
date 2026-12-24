@@ -67,7 +67,7 @@ This repository is public. Public visibility is not a license. Apart from the li
 
 The following are not owned by the Owner and are used under their own terms:
 
-- **Fonts:** Fraunces and Instrument Sans are loaded from Google Fonts and licensed under the SIL Open Font License 1.1.
+- **Fonts:** Fraunces and Instrument Sans are self-hosted in `fonts/` (no requests to Google) and licensed under the SIL Open Font License 1.1; license texts are in `fonts/licenses/`.
 
 ### No warranty
 
@@ -86,7 +86,7 @@ python3 -m http.server 8000
 ```
 
 Open http://localhost:8000/; stop the preview with Ctrl+C.
-An internet connection is needed for externally loaded fonts.
+Fonts are served from `fonts/`, so the preview works offline.
 
 ### Validation and publishing
 

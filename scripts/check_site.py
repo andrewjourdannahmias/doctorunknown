@@ -44,4 +44,12 @@ assert "Sitemap: https://doctorunknown.com/sitemap.xml" in (ROOT/"robots.txt").r
 urls={n.text for n in ET.parse(ROOT/"sitemap.xml").findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc")}
 assert urls=={"https://doctorunknown.com/"}
 assert "not a registered business entity" in texts["index.html"] and "belong to Andrew Jourdan" in texts["index.html"], "Keep the on-page legal notice (unregistered business, ownership)"
-print("PASS: page, local links, metadata, publishing files and legal notice")
+# Fonts are self-hosted so visitors' IP addresses are not sent to Google Fonts.
+font_css=ROOT/"fonts"/"fonts.css"
+font_files=re.findall(r"url\('([^']+)'\)", font_css.read_text())
+assert font_files and all((font_css.parent/f).is_file() for f in font_files), "fonts/fonts.css points to a missing font file"
+assert re.search(r"^\s*cp -r --parents fonts _site/$", (ROOT/".github/workflows/publish-pages.yml").read_text(), re.M), "publish-pages.yml must publish the fonts folder"
+for path, text in texts.items():
+    assert "fonts.googleapis.com" not in text and "fonts.gstatic.com" not in text, path+": load fonts from fonts/, not Google Fonts"
+    assert "fonts/fonts.css" in text, path+": missing self-hosted fonts stylesheet"
+print("PASS: page, local links, metadata, publishing files, self-hosted fonts and legal notice")
