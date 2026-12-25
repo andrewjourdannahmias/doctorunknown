@@ -46,12 +46,12 @@ This website and repository are for informational purposes only. No goods or ser
 
 The domains **doctorunknown.com** and **www.doctorunknown.com** are registered to and held by **Andrew Nahmias**, professionally known as **Andrew Jourdan** (the "Owner").
 
-Except for the third-party material listed below, the following are the property of the Owner:
+The Owner reserves any rights held in the branding and original work listed below. Copyright covers protectable expression. Names and short phrases are listed only as brand identifiers.
 
 - the name **Doctor Unknown**;
 - the Doctor Unknown logo, including the open hexagon "hex key" mark with its Staff of Hermes, and its placement beside the Doctor Unknown lettering;
 - the unknown-molecule background artwork;
-- the website's design, layout, text, code, color scheme and organization.
+- the original site text, code and creative arrangement of visual elements.
 
 ### Trademarks
 
@@ -61,7 +61,7 @@ Doctor Unknown™ is an unregistered trademark claimed by the Owner. It has not 
 
 © 2026 Andrew Nahmias (Andrew Jourdan). All rights reserved.
 
-This repository is public. Public visibility is not a license. Apart from the limited rights that GitHub's Terms of Service give other GitHub users to view and fork public repositories within GitHub, no license is granted to copy, modify, distribute, publicly display or create derivative works from any part of this website or repository, in whole or in part, without the Owner's prior written permission. Requests for permission may be sent to unknown@doctorunknown.com.
+The [rights notice](LICENSE) permits ordinary website use and preserves rights under applicable law, GitHub’s terms, third-party licenses and existing agreements. For other uses of protected material, obtain written permission. Requests for permission may be sent to unknown@doctorunknown.com.
 
 ### Third-party material
 
@@ -94,3 +94,7 @@ Fonts are served from `fonts/`, so the preview works offline.
 Run `python3 scripts/check_site.py` before opening a pull request. GitHub Actions checks metadata, local links, sitemap, robots and the domain file. Main requires pull requests and passing Site checks; force pushes and deletion remain blocked. Review mobile and desktop layouts and the contact link before publishing.
 
 Registrar transfer lock, auto-renewal, DNSSEC, GitHub Pages ownership verification and actual mailbox delivery require separate verification.
+
+## Protecting unpublished work
+
+Keep unpublished plans, pricing, partner negotiations and other confidential details out of website files, commit history, issues and pull requests. Use access-controlled storage and agree on confidentiality terms before sharing sensitive details. A copyright notice does not make public information confidential.
