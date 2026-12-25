@@ -43,7 +43,7 @@ assert (ROOT/"CNAME").read_text().strip()=="doctorunknown.com"
 assert "Sitemap: https://doctorunknown.com/sitemap.xml" in (ROOT/"robots.txt").read_text()
 urls={n.text for n in ET.parse(ROOT/"sitemap.xml").findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc")}
 assert urls=={"https://doctorunknown.com/"}
-assert "not a registered business entity" in texts["index.html"] and "belong to Andrew Jourdan" in texts["index.html"], "Keep the on-page legal notice (unregistered business, ownership)"
+assert "not a registered business entity" in texts["index.html"] and "belong to Andrew Jourdan Nahmias" in texts["index.html"], "Keep the on-page legal notice (unregistered business, ownership)"
 # Fonts are self-hosted so visitors' IP addresses are not sent to Google Fonts.
 font_css=ROOT/"fonts"/"fonts.css"
 font_files=re.findall(r"url\('([^']+)'\)", font_css.read_text())
