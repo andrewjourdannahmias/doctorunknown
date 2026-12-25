@@ -44,7 +44,7 @@ This website and repository are for informational purposes only. No goods or ser
 
 ### Ownership
 
-The domains **doctorunknown.com** and **www.doctorunknown.com** are registered to and held by **Andrew Nahmias**, professionally known as **Andrew Jourdan** (the "Owner").
+The domain **doctorunknown.com**, including its **www** subdomain, is held by **Andrew Nahmias**, professionally known as **Andrew Jourdan** (the "Owner").
 
 The Owner reserves any rights held in the branding and original work listed below. Copyright covers protectable expression. Names and short phrases are listed only as brand identifiers.
 
@@ -55,7 +55,7 @@ The Owner reserves any rights held in the branding and original work listed belo
 
 ### Trademarks
 
-Doctor Unknown™ is an unregistered trademark claimed by the Owner. It has not been registered with the United States Patent and Trademark Office or any other trademark office.
+Doctor Unknown™ is an unregistered trademark claimed by the Owner. No trademark registration is asserted.
 
 ### Copyright
 
